@@ -117,6 +117,38 @@ paginate: true
 
 ---
 
+# 與行政法人合作經驗分享
+
+---
+
+# 文策院 TCCF 2020 App
+![h:600px](./img/tccf-app.png)
+
+---
+
+# 時程與項目
+- 簽訂合約 -> 上架，三個月
+- Android App
+- iOS App
+- 網頁管理後台
+- 與外部廠商系統串接
+
+---
+
+# [OPass](https://opass.app/)
+![h:550px](./img/OPass.png)
+
+---
+
+# 磨合點
+- 非開放文書格式
+- 智慧財產權所有權
+- 進度報告文書作業
+	- 專案開源都在 GitHub
+	- 截圖 commit 紀錄排版
+
+---
+
 # Thanks for listening
 
 <br />
